@@ -1,0 +1,24 @@
+# Build-Ergebnisse, fertige Dateien liegen in den Releases
+bin/
+Export/
+fuer-die-uhr/
+*.prg
+*.iq
+
+# Schlüssel
+developer_key*
+*.der
+*.pem
+
+# Trainingsdaten von der Uhr
+LOGS/
+*.TXT
+
+# Nur lokal
+sicherung/
+CLAUDE.md
+/vorschau.png
+.claude/
+*.log
+Thumbs.db
+desktop.ini

@@ -1,0 +1,4 @@
+# Nur fuer den Simulator: spielt feste Beispielsituationen ab
+project.manifest = manifest.xml
+base.sourcePath = source
+base.excludeAnnotations = nodemo
