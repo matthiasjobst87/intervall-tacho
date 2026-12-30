@@ -152,6 +152,17 @@ module Logic {
         return 5;
     }
 
+    // Garmins Farbbereiche der Schrittfrequenz: 1 = rot (unter 153) bis 5 = lila (ueber 183).
+    // 0 = ohne Farbe: kein Wert oder Gehen (unter 130)
+    function cadenceZone(spm as Number?) as Number {
+        if (spm == null || spm < 130) { return 0; }
+        if (spm < 153) { return 1; }
+        if (spm < 164) { return 2; }
+        if (spm < 174) { return 3; }
+        if (spm <= 183) { return 4; }
+        return 5;
+    }
+
     function clamp(f as Numeric) as Float {
         if (f < 0.0) { return 0.0; }
         if (f > 1.0) { return 1.0; }

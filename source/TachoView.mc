@@ -16,6 +16,8 @@ class TachoView extends WatchUi.DataField {
     const C_DIM = 0xA8A8A8;
     const C_LINE = 0x404040;
     const ZONE_COLORS = [0x8A8A8A, 0x2E8BFF, 0x22C55E, 0xFF9F1C, 0xFF4D3D] as Array<Number>;
+    // Schrittfrequenz, Index aus Logic.cadenceZone
+    const CADENCE_COLORS = [0xFFFFFF, 0xFF4D3D, 0xFF9F1C, 0x22C55E, 0x2E8BFF, 0xB266FF] as Array<Number>;
 
     // Aktueller Schritt
     var mInWorkout as Boolean = false;
@@ -237,7 +239,7 @@ class TachoView extends WatchUi.DataField {
         dc.drawLine(x(70), x(324), x(384), x(324));
         dc.drawLine(x(227), x(334), x(227), x(422));
         var cad = mCadence;
-        text(dc, x(150), x(362), mFSide, cad != null ? cad.toString() : "--", Graphics.COLOR_WHITE);
+        text(dc, x(150), x(362), mFSide, cad != null ? cad.toString() : "--", CADENCE_COLORS[Logic.cadenceZone(cad)]);
         text(dc, x(168), x(412), mFSmall, "spm", C_DIM);
         text(dc, x(304), x(362), mFSide, showPace ? hrText() : paceText(), Graphics.COLOR_WHITE);
         text(dc, x(286), x(412), mFSmall, showPace ? "bpm" : "/km", C_DIM);

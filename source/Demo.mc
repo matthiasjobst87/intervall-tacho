@@ -27,9 +27,10 @@ module Demo {
         set(v, KIND_PACE, 274, 268, Activity.WORKOUT_STEP_DURATION_DISTANCE, 1200);
         if (n == 1) {
             v.mPace = 283;
+            v.mCadence = 162;
         } else if (n == 2) {
             v.mPace = 262;
-            v.mCadence = 182;
+            v.mCadence = 186;
             v.mHr = 168;
         } else if (n == 3) {
             v.mPace = 352;
@@ -39,9 +40,9 @@ module Demo {
             set(v, KIND_HR, 121, 140, Activity.WORKOUT_STEP_DURATION_TIME, 2100);
         } else if (n == 4) {
             v.mLabel = "Erholung";
-            v.mPace = 405;
+            v.mPace = 585;
             v.mHr = 149;
-            v.mCadence = 162;
+            v.mCadence = 112;
             v.mTimer = 38000;
             set(v, KIND_NONE, 0, 0, Activity.WORKOUT_STEP_DURATION_OPEN, 0);
         } else if (n == 5) {
@@ -49,6 +50,7 @@ module Demo {
             v.mInWorkout = false;
             v.mPace = null;
             v.mHr = 188;
+            v.mCadence = 148;
             v.mTimer = 4354000;
             set(v, KIND_NONE, 0, 0, -1, 0);
         }

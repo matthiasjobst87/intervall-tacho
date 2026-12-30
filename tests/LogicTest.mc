@@ -59,3 +59,16 @@ function formats(logger as Test.Logger) as Boolean {
         && Logic.distance(632.4).equals("640 m") && Logic.distance(1195).equals("1,20 km") && Logic.distance(-5).equals("0 m")
         && Logic.rangeText(KIND_PACE, 274, 268).equals("4:28–4:34 /km");
 }
+
+(:test)
+function cadenceZones(logger as Test.Logger) as Boolean {
+    var spm = [0, 129, 130, 152, 153, 163, 164, 173, 174, 183, 184] as Array<Number>;
+    var want = [0, 0, 1, 1, 2, 2, 3, 3, 4, 4, 5] as Array<Number>;
+    for (var i = 0; i < spm.size(); i++) {
+        if (Logic.cadenceZone(spm[i]) != want[i]) {
+            logger.debug("falsch bei " + spm[i]);
+            return false;
+        }
+    }
+    return Logic.cadenceZone(null) == 0;
+}
